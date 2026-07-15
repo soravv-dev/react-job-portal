@@ -8,7 +8,7 @@ https://react-job-portal-bwu2.vercel.app/
 
 ## 📂 GitHub Repository
 
-https://github.com/sorav-dev/react-job-portal
+ 
 
 ---
 
