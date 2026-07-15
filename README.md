@@ -7,7 +7,7 @@ A modern and fully responsive Job Portal built with React, Vite and Tailwind CSS
 https://react-job-portal-bwu2.vercel.app/
 
 ## 📂 GitHub Repository
-
+https://github.com/soravv-dev/react-job-portal
  
 
 ---
